@@ -104,7 +104,7 @@ def handler(job: dict) -> dict:
         }
 
 
-if __name__ == "__main__":
-    _start_ollama()
-    _wait_for_ollama()
-    runpod.serverless.start({"handler": handler})
+_start_ollama()
+_wait_for_ollama()
+runpod.serverless.start({"handler": handler})
+
